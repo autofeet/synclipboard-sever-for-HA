@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- Update upstream to 3.3.6 (sha256:4e38e570d2d6c3eee55525ad2305b5414bad02b4aa89d546e5b4dbb6f7d91fec).
+- Passed startup, authentication, text round-trip and container-replacement persistence checks.
+
 ## 0.1.4
 
 - Update upstream to 3.3.5 (sha256:6deb2b22b3ed81bbd85f531065b55e5ba0e950611c6d3790e861b3bb915e5988).

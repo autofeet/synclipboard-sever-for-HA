@@ -1,4 +1,4 @@
-FROM jericx/syncclipboard-server@sha256:6deb2b22b3ed81bbd85f531065b55e5ba0e950611c6d3790e861b3bb915e5988
+FROM jericx/syncclipboard-server@sha256:4e38e570d2d6c3eee55525ad2305b5414bad02b4aa89d546e5b4dbb6f7d91fec
 RUN apt-get update \
     && apt-get install -y --no-install-recommends jq \
     && rm -rf /var/lib/apt/lists/*
